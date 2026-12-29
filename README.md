@@ -192,6 +192,7 @@ Desde **`CAM`** en pantalla o **Herramientas EBOOT 1.01 y Modo Foto** en el Men�
 * **¿Funciona en Mali / Dimensity / PowerVR?** Sí, usando el driver Vulkan **Stock** (con `FSR 1.0`, ya que `SGSR2` es exclusivo de Adreno y el launcher hace fallback automático).
 * **¿Cómo cambio de arma?** Con **`Cruceta Izquierda / Derecha`** en combate (también visible en el pad táctil `Zero`; si no ves las flechas, ajusta opacidad/escala o usa `✎`).
 * **¿Cuál driver usar si tengo Snapdragon?** En *Drivers GPU (Exp.)* puedes probar **Turnip**; si ves parpadeos activa *Modo Turnip Sysmem*, o usa **Stock** si prefieres estabilidad inmediata.
+* **Ya tengo el ZIP del driver. ¿Cómo lo instalo?** Cierra el juego, abre **Drivers GPU (Exp.) → Instalar .zip Local** y elige el ZIP compatible sin descomprimirlo. Si lo guardaste en Descargas con [Driver Driver](https://github.com/chosen-man/driver-driver/blob/main/docs/start/es.md), búscalo en la carpeta del creador dentro de `Driver Driver`. Al instalarlo, queda seleccionado. Para volver al de fábrica, elige **Driver Vulkan del Sistema (Predeterminado)**.
 
 </details>
 

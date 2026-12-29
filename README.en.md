@@ -58,7 +58,7 @@
 | ARM64 Native Core & Vulkan Renderer | Working | Playable on **Adreno**, **Mali**, **Xclipse**, and **PowerVR**; **Frame Generation (3 modes)**, **HDR10**, **SMAA**, **SGSR2**, **Dynamic Resolution**, and shader cache. |
 | Audio, VFS, DLCs, Mods & Fan Translations | Working | Direct reading without unpacking, **custom folder / external SD card**, 2-column DLC grid (`.pkg`/`.disabled`), dump verifier, and per-mod management. |
 | Touch Controls, Touch Camera, Quick Menu & Trophies | Working | `Zero` layout, **floating left stick**, **gyro**, **rumble**, **Touch Camera (`0.40×–2.50×`)**, **AudioFocus**, **Hz** control, 50-entry Glossary, PNG capture, and `.zip` export. |
-| `Drivers GPU (Exp.)` (Adreno Turnip / Mali PanVK / Xclipse) | Experimental | Automatic GPU detection to filter compatible repos; automatic fallback to Stock driver and background Adreno Turbo release. |
+| `GPU Drivers (Exp.)` (Adreno Turnip / Mali PanVK / Xclipse) | Experimental | Automatic GPU detection to filter compatible repos; automatic fallback to Stock driver and background Adreno Turbo release. |
 | `Graphics Auto-Checker` & `Experimental Cheats` | Experimental | SoC/RAM-based presets in *Device Info* and separated experimental cheats. |
 | Ultrawide Aspect Ratios (`20:9` / `21:9`) | Partial | Minor HUD offset on some elements (`16:9` keeps original alignment). |
 
@@ -123,7 +123,7 @@
 * **[EXPERIMENTAL] Experimental Zone:** **Adreno Turnip / Mali PanVK / Samsung Xclipse** custom GPU drivers with automatic GPU detection to filter compatible repos and automatic Stock fallback, **Graphics Auto-Checker**, and **Experimental Cheats**.
 
 > [!WARNING]
-> **Experimental Zone (`Drivers GPU (Exp.)`, `Graphics Auto-Checker` & `Experimental Cheats`):** results vary by SoC, ROM, Android API level, and selected Vulkan driver. If Turnip shows black flickering in GMEM, enable **`Turnip Sysmem Mode`**; if a custom driver fails on boot, the launcher automatically reverts to **Stock**.
+> **Experimental Zone (`GPU Drivers (Exp.)`, `Graphics Auto-Checker` & `Experimental Cheats`):** results vary by SoC, ROM, Android API level, and selected Vulkan driver. If Turnip shows black flickering in GMEM, enable **`Turnip Sysmem Mode`**; if a custom driver fails on boot, the launcher automatically reverts to **Stock**.
 
 ---
 
@@ -182,7 +182,8 @@ Open FreeCam and run live UE3 console commands from the on-screen **`CAM`** butt
 * **Japanese audio with English/Spanish text?** Enable the fan translation patch + **JP DLC Undub** mod under `/sdcard/Drakengard3/mods/`.
 * **Does it run on Mali / Dimensity / PowerVR?** Yes, using the **Stock** Vulkan driver (`FSR 1.0` fallback is automatic because `SGSR2` targets Adreno GPUs).
 * **How do I switch weapons?** Press **`D-Pad Left / Right`** in combat (also available on the `Zero` touch overlay; customize opacity/size with `✎`).
-* **Which driver on Snapdragon?** Try **Turnip** in *Drivers GPU (Exp.)* (enable *Turnip Sysmem Mode* if flickering occurs), or stick with **Stock** for immediate stability.
+* **Which driver on Snapdragon?** Try **Turnip** in *GPU Drivers (Exp.)* (enable *Turnip Sysmem Mode* if flickering occurs), or stick with **Stock** for immediate stability.
+* **How do I use a driver ZIP I already have?** Close the game, open **GPU Drivers (Exp.) → Install Local (.zip)** and pick the compatible ZIP without extracting it. If you saved it to Downloads with [Driver Driver](https://github.com/chosen-man/driver-driver/blob/main/docs/start/en.md), look in the creator’s folder under `Driver Driver`. A successful import selects the driver. To switch back, choose **System Vulkan Driver (Default)**.
 
 </details>
 
@@ -201,7 +202,7 @@ Open FreeCam and run live UE3 console commands from the on-screen **`CAM`** butt
 ## Known Issues
 
 * In ultrawide/widescreen aspect ratios (`20:9` / `21:9`), some HUD elements may appear slightly shifted compared to the original layout; select `16:9` in the launcher if you prefer exact HUD alignment.
-* **Custom GPU Drivers (`Drivers GPU (Exp.)`)** and **Experimental Cheats** are experimental features whose stability depends on your SoC, Android API level, and selected Vulkan driver: if a Turnip driver shows visual flickering in GMEM, enable **`Turnip Sysmem Mode`**; if a driver fails to boot, the launcher automatically reverts to the Stock driver.
+* **Custom GPU Drivers (`GPU Drivers (Exp.)`)** and **Experimental Cheats** are experimental features whose stability depends on your SoC, Android API level, and selected Vulkan driver: if a Turnip driver shows visual flickering in GMEM, enable **`Turnip Sysmem Mode`**; if a driver fails to boot, the launcher automatically reverts to the Stock driver.
 
 ---
 
